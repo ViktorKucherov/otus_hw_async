@@ -1,0 +1,9 @@
+aiohttp
+SQLAlchemy>=1.4
+asyncpg
+pytest
+pytest-asyncio
+pytest-mock
+aiosqlite
+python-dotenv
+
